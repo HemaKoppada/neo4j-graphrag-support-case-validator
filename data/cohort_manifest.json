@@ -1,0 +1,21 @@
+{
+  "dataset_name": "GraphRAG Support Case Assistant selected cohort",
+  "selection_seed": 20260807,
+  "target_case_count": 5000,
+  "selected_case_count": 5000,
+  "selected_ground_truth_count": 5000,
+  "selected_case_ids_sha256": "b5ff70c954e4256693992f5a93f1978613d76e89c7342259a9188a60da7c1d3e",
+  "cohort_id": "b5ff70c954e4256693992f5a93f1978613d76e89c7342259a9188a60da7c1d3e",
+  "selected_cases_sha256": "7adf42beab2f7ded9510b912eb5ad6463da2d5005211628cb547e4c6b91a5f44",
+  "selected_ground_truth_sha256": "37e9ab1bbbaa8f6246fb9fb558ca4c4bb490ead7f17ec8b81595f5ed23da5444",
+  "source_case_count": 10000,
+  "source_ground_truth_count": 10000,
+  "source_cases_sha256": "d2370eb1c02f093dd154f0c16f63a0603a72ba7004399c30d4cfd7bf856ab9ed",
+  "source_ground_truth_sha256": "0724bba0b7fad94f1c82c3982f0f1191e7d3e7e85c4d07d16409622881895b25",
+  "selected_cluster_count": 400,
+  "selected_cases_per_cluster": {
+    "minimum": 12,
+    "maximum": 13
+  },
+  "source_data_is_not_copied_into_cohort": true
+}
